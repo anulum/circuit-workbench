@@ -21,3 +21,4 @@ Repository foundation and validation tooling are being prepared. There is no rel
 ### Changed
 
 - The open Dependabot updates are adopted: the development lock moves mypy to 2.4.1, pytest to 9.2.0, types-markdown to 3.11.3.20261108, types-pyyaml to 6.0.12.20261113 and zizmor to 1.32.0 and adds ast-serialize 0.13.1; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
+- The open Dependabot updates are adopted: the development lock moves types-markdown to 3.11.3.20261122, types-pyyaml to 6.0.12.20261122 and zizmor to 1.33.1. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
