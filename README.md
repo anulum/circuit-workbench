@@ -20,6 +20,7 @@ CIRCUIT-WORKBENCH — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-workbench)](https://api.reuse.software/info/github.com/anulum/circuit-workbench)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17593/badge)](https://www.bestpractices.dev/projects/17593)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984973.svg)](https://doi.org/10.5281/zenodo.24984973)
 
 Circuit Workbench is being built as the thin, headless-backed operator inspection and review client of the circuit platform. It renders design views, run observations, acceptance reports, autonomy ceilings and canonical approval digests with their custodied evidence summaries — containing zero UI-only design, verification, learning or actuation logic. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed workbench client, workspace-session service, review renderer or qualified record schema.
 
@@ -86,7 +87,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
