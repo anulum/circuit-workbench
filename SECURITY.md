@@ -12,6 +12,6 @@ CIRCUIT-WORKBENCH — repository foundation
 
 The repository has no released executable runtime or hosted service. No released version is represented as supported or independently assessed.
 
-Report a suspected vulnerability privately to Miroslav Šotek at protoscience@anulum.li. Include the affected source revision, environment and a bounded description of the observable behaviour. Do not post credentials, customer designs, confidential compartment views, operator session tokens, private approval records or sensitive files in a public report.
+Report a suspected vulnerability privately to Miroslav Šotek at <protoscience@anulum.li>. Include the affected source revision, environment and a bounded description of the observable behaviour. Do not post credentials, customer designs, confidential compartment views, operator session tokens, private approval records or sensitive files in a public report.
 
 The maintainer coordinates assessment and any disclosure. No guaranteed response or remediation time is claimed. A source or signature check does not establish runtime isolation, browser or renderer sandboxing, human reviewer presence or permission to approve a gate, bypass headless admission or actuate hardware.

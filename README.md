@@ -31,6 +31,7 @@ Circuit Workbench is part of the **SC Neuromorphic Computing Systems** group (SC
 </p>
 
 **What does not exist yet:**
+
 - a workbench client, session server or review-view renderer;
 - a registered runtime record schema;
 - any hosted web application.
@@ -60,6 +61,7 @@ Circuit Workbench is part of the **SC Neuromorphic Computing Systems** group (SC
 **Capability registration and handoffs:** Operates purely as a headless-backed client over Circuit Core and Circuit Flow (`0` solver manifests) and exchanges review views with Circuit Core and SC-NC Studio.
 
 **Explicit non-claims and operating boundaries:**
+
 - It registers zero solver manifests and contains zero UI-only schematic, layout, verification, learning or equipment-actuation logic: every operation exists headlessly through Circuit Core and Circuit Flow.
 - It never constructs shadow approvals, hides autonomy or clamp limits, or alters an evidence summary's digest.
 - Confidential enclave summaries are rendered strictly inside their enclave session and never cached into lower-class storage.
@@ -67,6 +69,7 @@ Circuit Workbench is part of the **SC Neuromorphic Computing Systems** group (SC
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -87,6 +90,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -120,6 +124,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

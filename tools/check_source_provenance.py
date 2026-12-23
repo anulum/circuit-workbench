@@ -56,7 +56,7 @@ EXCLUDED = frozenset(
 SELECTED_ORIGINALS = {
     "LICENSE": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
     "LICENSES/AGPL-3.0-or-later.txt": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
-    "REUSE.toml": "fb23a40addf8a8ffadd959746be386f0ad6b0cacbc551a7e083c97f9bc8fee3a",
+    "REUSE.toml": "3b05b057afd791ab6cd047d55e729d4daffef655a9700d936b99e325a1197749",
     "docs/assets/anulum_logo.png": "fe4b3b24226e87045d4aac09284f30ee8a83bd95f9af0509272a063e284067d3",
     "docs/assets/anulum_logo_company.jpg": "9da6307f95e6873a8cfd832711198585f3c941643ba34e294ecdee75c969ac98",
     "docs/assets/fortis_studio_logo.jpg": "2ca030309b1c4a8dafcf0cf9de57d2b44fa6ff7725aa915ddb1bdd4718dc9b06",
@@ -92,7 +92,9 @@ SELECTED_ORIGINALS = {
     "docs/assets/sc_neurocore_studio_workflow.svg": "2d42c0b3415d6a14fe004f64b07b16df9b0897010b8bd36c3e5202ff89e73b56",
     "docs/assets/sc_neurocore_target_state.svg": "2d1891201c8864152e42e9723120c6e709e588d9ef4f47d2e8d92cbd9774b2d0",
 }
-COMMENT_SUFFIXES = frozenset({".py", ".md", ".yml", ".yaml", ".toml", ".cff", ".in", ".txt"})
+COMMENT_SUFFIXES = frozenset(
+    {".py", ".md", ".yml", ".yaml", ".toml", ".cff", ".in", ".ini", ".txt"}
+)
 COMMENT_NAMES = frozenset(
     {".editorconfig", ".gitattributes", ".gitignore", "Makefile", "CODEOWNERS"}
 )

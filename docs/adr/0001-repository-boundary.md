@@ -17,6 +17,7 @@ Interactive EDA GUIs frequently accumulate hidden netlist edits, waiver toggles 
 ## Decision
 
 **What Circuit Workbench owns:**
+
 - workspace session;
 - review view;
 
@@ -39,5 +40,6 @@ Interactive EDA GUIs frequently accumulate hidden netlist edits, waiver toggles 
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Workbench imports only Circuit Core and Circuit Flow and holds zero solver or actuation authority;
 - every human review displays the exact digest-verified summary and caveats recorded in the approval trail.

@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - design views, run observations and acceptance reports;
 - custodied evidence summaries and approval digests;
 - operator workspace preferences.
 
 They grant no authority to:
+
 - bypass Circuit Core admission, person approvals or Circuit Automation clamps;
 - execute UI-only transformations absent from headless CLI/API flows;
 - strip statistical caveats, compartment banners or named-trust disclosures;
